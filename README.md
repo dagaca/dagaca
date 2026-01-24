@@ -8,7 +8,7 @@
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Explore%20My%20Work-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/dagaca)  
 
-![age](https://img.shields.io/badge/age-26-1f77b4)
+![age](https://img.shields.io/badge/age-27-1f77b4)
 ![focus](https://img.shields.io/badge/focus-AI-4caf50)
 ![living](https://img.shields.io/badge/living-Turkey-red)
 ![visitors](https://profile-counter.glitch.me/{dagaca}/count.svg)
