@@ -14,8 +14,6 @@
 ![visitors](https://profile-counter.glitch.me/{dagaca}/count.svg)
 
 
-<img align="center" alt="Coding" width="1000" src="https://r.resimlink.com/0LGXN.gif">
-
 
 ## 🧠 GitHub Stats & Contributions:
 
