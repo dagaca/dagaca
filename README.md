@@ -4,7 +4,7 @@
 
 I build AI-driven software and data solutions that connect industrial operations, machine learning, and intelligent automation.
 
-[LinkedIn](https://www.linkedin.com/in/damlaagaca) · [Kaggle](https://kaggle.com/dagaca) · [IEEE Publication](https://doi.org/10.1109/ELECO69582.2025.11329358)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damlaagaca) [![Kaggle](https://img.shields.io/badge/Kaggle-007AA5?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/dagaca) [![IEEE Publication](https://img.shields.io/badge/IEEE%20Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://doi.org/10.1109/ELECO69582.2025.11329358)
 
 ![age](https://img.shields.io/badge/age-28-1f77b4)
 ![focus](https://img.shields.io/badge/focus-AI-4caf50)
