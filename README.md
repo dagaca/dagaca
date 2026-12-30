@@ -8,7 +8,7 @@ I build AI-driven software and data solutions that connect industrial operations
 
 ![age](https://img.shields.io/badge/age-28-1f77b4)
 ![focus](https://img.shields.io/badge/focus-AI-4caf50)
-![living](https://img.shields.io/badge/living-Turkey-red)
+![living](https://img.shields.io/badge/living-Türkiye-red)
 
 ## Skills & Tools
 
